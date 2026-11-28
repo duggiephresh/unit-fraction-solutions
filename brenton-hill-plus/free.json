@@ -1,0 +1,1201 @@
+{
+"2": [
+"chains_from_giuga/free_2.txt",
+{
+"n": 2,
+"p0": 2,
+"steps": 0,
+"terms": 2,
+"explicit": true,
+"elements": [
+2,
+3
+]
+}
+],
+"3": [
+"chains_from_giuga/free_3.txt",
+{
+"n": 3,
+"p0": 2,
+"steps": 0,
+"terms": 2,
+"explicit": true,
+"elements": [
+3,
+2
+]
+}
+],
+"6": [
+"chains_from_giuga/free_6.txt",
+{
+"n": 6,
+"p0": 14,
+"steps": 89,
+"terms": 103,
+"explicit": false
+}
+],
+"7": [
+"chains_from_giuga/free_7.txt",
+{
+"n": 7,
+"p0": 3,
+"steps": 0,
+"terms": 3,
+"explicit": true,
+"elements": [
+7,
+2,
+3
+]
+}
+],
+"12": [
+"chains_from_giuga/free_12.txt",
+{
+"n": 12,
+"p0": 19,
+"steps": 237,
+"terms": 256,
+"explicit": false
+}
+],
+"15": [
+"chains_from_giuga/free_15.txt",
+{
+"n": 15,
+"p0": 7,
+"steps": 27,
+"terms": 34,
+"explicit": false
+}
+],
+"20": [
+"chains_from_giuga/free_20.txt",
+{
+"n": 20,
+"p0": 13,
+"steps": 104,
+"terms": 117,
+"explicit": false
+}
+],
+"21": [
+"chains_from_giuga/free_21.txt",
+{
+"n": 21,
+"p0": 6,
+"steps": 15,
+"terms": 21,
+"explicit": false
+}
+],
+"23": [
+"chains_from_giuga/free_23.txt",
+{
+"n": 23,
+"p0": 3,
+"steps": 2,
+"terms": 5,
+"explicit": true,
+"elements": [
+23,
+2,
+3,
+11,
+31
+]
+}
+],
+"25": [
+"chains_from_giuga/free_25.txt",
+{
+"n": 25,
+"p0": 3,
+"steps": 4,
+"terms": 7,
+"explicit": true,
+"elements": [
+25,
+2,
+3,
+1097,
+11,
+29,
+2753
+]
+}
+],
+"27": [
+"chains_from_giuga/free_27.txt",
+{
+"n": 27,
+"p0": 5,
+"steps": 6,
+"terms": 11,
+"explicit": true,
+"elements": [
+27,
+2,
+5,
+7,
+11,
+467,
+37,
+35243,
+8502590773,
+334962325001698573,
+478842246522092217771700828412279971
+]
+}
+],
+"28": [
+"chains_from_giuga/free_28.txt",
+{
+"n": 28,
+"p0": 11,
+"steps": 69,
+"terms": 80,
+"explicit": false
+}
+],
+"29": [
+"chains_from_giuga/free_29.txt",
+{
+"n": 29,
+"p0": 3,
+"steps": 4,
+"terms": 7,
+"explicit": true,
+"elements": [
+29,
+2,
+3,
+67,
+25,
+13,
+2981
+]
+}
+],
+"30": [
+"chains_from_giuga/free_30.txt",
+{
+"n": 30,
+"p0": 56,
+"steps": 830,
+"terms": 886,
+"explicit": false
+}
+],
+"31": [
+"chains_from_giuga/free_31.txt",
+{
+"n": 31,
+"p0": 3,
+"steps": 2,
+"terms": 5,
+"explicit": true,
+"elements": [
+31,
+2,
+3,
+23,
+11
+]
+}
+],
+"33": [
+"chains_from_giuga/free_33.txt",
+{
+"n": 33,
+"p0": 5,
+"steps": 13,
+"terms": 18,
+"explicit": false
+}
+],
+"35": [
+"chains_from_giuga/free_35.txt",
+{
+"n": 35,
+"p0": 4,
+"steps": 3,
+"terms": 7,
+"explicit": true,
+"elements": [
+35,
+2,
+3,
+11,
+31,
+67,
+369067
+]
+}
+],
+"36": [
+"chains_from_giuga/free_36.txt",
+{
+"n": 36,
+"p0": 24,
+"steps": 250,
+"terms": 274,
+"explicit": false
+}
+],
+"38": [
+"chains_from_giuga/free_38.txt",
+{
+"n": 38,
+"p0": 8,
+"steps": 29,
+"terms": 37,
+"explicit": false
+}
+],
+"39": [
+"chains_from_giuga/free_39.txt",
+{
+"n": 39,
+"p0": 5,
+"steps": 6,
+"terms": 11,
+"explicit": true,
+"elements": [
+39,
+2,
+5,
+7,
+11,
+127,
+31,
+2389,
+23767,
+3516457192033,
+4631228993299116641473
+]
+}
+],
+"42": [
+"chains_from_giuga/free_42.txt",
+{
+"n": 42,
+"p0": 44,
+"steps": 766,
+"terms": 810,
+"explicit": false
+}
+],
+"43": [
+"chains_from_giuga/free_43.txt",
+{
+"n": 43,
+"p0": 3,
+"steps": 1,
+"terms": 4,
+"explicit": true,
+"elements": [
+43,
+2,
+3,
+7
+]
+}
+],
+"44": [
+"chains_from_giuga/free_44.txt",
+{
+"n": 44,
+"p0": 10,
+"steps": 62,
+"terms": 72,
+"explicit": false
+}
+],
+"47": [
+"chains_from_giuga/free_47.txt",
+{
+"n": 47,
+"p0": 3,
+"steps": 2,
+"terms": 5,
+"explicit": true,
+"elements": [
+47,
+2,
+3,
+395,
+7
+]
+}
+],
+"49": [
+"chains_from_giuga/free_49.txt",
+{
+"n": 49,
+"p0": 3,
+"steps": 9,
+"terms": 12,
+"explicit": false
+}
+],
+"51": [
+"chains_from_giuga/free_51.txt",
+{
+"n": 51,
+"p0": 5,
+"steps": 13,
+"terms": 18,
+"explicit": false
+}
+],
+"55": [
+"chains_from_giuga/free_55.txt",
+{
+"n": 55,
+"p0": 4,
+"steps": 2,
+"terms": 6,
+"explicit": true,
+"elements": [
+55,
+2,
+3,
+7,
+179,
+24323
+]
+}
+],
+"56": [
+"chains_from_giuga/free_56.txt",
+{
+"n": 56,
+"p0": 12,
+"steps": 57,
+"terms": 69,
+"explicit": false
+}
+],
+"57": [
+"chains_from_giuga/free_57.txt",
+{
+"n": 57,
+"p0": 5,
+"steps": 11,
+"terms": 16,
+"explicit": false
+}
+],
+"61": [
+"chains_from_giuga/free_61.txt",
+{
+"n": 61,
+"p0": 3,
+"steps": 5,
+"terms": 8,
+"explicit": true,
+"elements": [
+61,
+2,
+3,
+7,
+187,
+485,
+150809,
+971259409
+]
+}
+],
+"62": [
+"chains_from_giuga/free_62.txt",
+{
+"n": 62,
+"p0": 8,
+"steps": 22,
+"terms": 30,
+"explicit": false
+}
+],
+"64": [
+"chains_from_giuga/free_64.txt",
+{
+"n": 64,
+"p0": 8,
+"steps": 32,
+"terms": 40,
+"explicit": false
+}
+],
+"67": [
+"chains_from_giuga/free_67.txt",
+{
+"n": 67,
+"p0": 3,
+"steps": 4,
+"terms": 7,
+"explicit": true,
+"elements": [
+67,
+2,
+3,
+25,
+13,
+29,
+2981
+]
+}
+],
+"70": [
+"chains_from_giuga/free_70.txt",
+{
+"n": 70,
+"p0": 26,
+"steps": 216,
+"terms": 242,
+"explicit": false
+}
+],
+"72": [
+"chains_from_giuga/free_72.txt",
+{
+"n": 72,
+"p0": 26,
+"steps": 201,
+"terms": 227,
+"explicit": false
+}
+],
+"75": [
+"chains_from_giuga/free_75.txt",
+{
+"n": 75,
+"p0": 8,
+"steps": 41,
+"terms": 49,
+"explicit": false
+}
+],
+"77": [
+"chains_from_giuga/free_77.txt",
+{
+"n": 77,
+"p0": 3,
+"steps": 14,
+"terms": 17,
+"explicit": false
+}
+],
+"78": [
+"chains_from_giuga/free_78.txt",
+{
+"n": 78,
+"p0": 35,
+"steps": 393,
+"terms": 428,
+"explicit": false
+}
+],
+"79": [
+"chains_from_giuga/free_79.txt",
+{
+"n": 79,
+"p0": 3,
+"steps": 5,
+"terms": 8,
+"explicit": true,
+"elements": [
+79,
+2,
+3,
+11,
+301,
+17,
+1049,
+3696653
+]
+}
+],
+"81": [
+"chains_from_giuga/free_81.txt",
+{
+"n": 81,
+"p0": 5,
+"steps": 12,
+"terms": 17,
+"explicit": false
+}
+],
+"84": [
+"chains_from_giuga/free_84.txt",
+{
+"n": 84,
+"p0": 48,
+"steps": 717,
+"terms": 765,
+"explicit": false
+}
+],
+"86": [
+"chains_from_giuga/free_86.txt",
+{
+"n": 86,
+"p0": 8,
+"steps": 32,
+"terms": 40,
+"explicit": false
+}
+],
+"88": [
+"chains_from_giuga/free_88.txt",
+{
+"n": 88,
+"p0": 10,
+"steps": 48,
+"terms": 58,
+"explicit": false
+}
+],
+"92": [
+"chains_from_giuga/free_92.txt",
+{
+"n": 92,
+"p0": 8,
+"steps": 26,
+"terms": 34,
+"explicit": false
+}
+],
+"93": [
+"chains_from_giuga/free_93.txt",
+{
+"n": 93,
+"p0": 5,
+"steps": 9,
+"terms": 14,
+"explicit": false
+}
+],
+"94": [
+"chains_from_giuga/free_94.txt",
+{
+"n": 94,
+"p0": 8,
+"steps": 29,
+"terms": 37,
+"explicit": false
+}
+],
+"95": [
+"chains_from_giuga/free_95.txt",
+{
+"n": 95,
+"p0": 4,
+"steps": 6,
+"terms": 10,
+"explicit": false
+}
+],
+"98": [
+"chains_from_giuga/free_98.txt",
+{
+"n": 98,
+"p0": 12,
+"steps": 108,
+"terms": 120,
+"explicit": false
+}
+],
+"99": [
+"chains_from_giuga/free_99.txt",
+{
+"n": 99,
+"p0": 6,
+"steps": 11,
+"terms": 17,
+"explicit": false
+}
+],
+"100": [
+"chains_from_giuga/free_100.txt",
+{
+"n": 100,
+"p0": 15,
+"steps": 169,
+"terms": 184,
+"explicit": false
+}
+],
+"101": [
+"chains_from_giuga/free_101.txt",
+{
+"n": 101,
+"p0": 3,
+"steps": 4,
+"terms": 7,
+"explicit": true,
+"elements": [
+101,
+2,
+3,
+17,
+149,
+11,
+3109
+]
+}
+],
+"105": [
+"chains_from_giuga/free_105.txt",
+{
+"n": 105,
+"p0": 13,
+"steps": 89,
+"terms": 102,
+"explicit": false
+}
+],
+"107": [
+"chains_from_giuga/free_107.txt",
+{
+"n": 107,
+"p0": 3,
+"steps": 7,
+"terms": 10,
+"explicit": false
+}
+],
+"110": [
+"chains_from_giuga/free_110.txt",
+{
+"n": 110,
+"p0": 21,
+"steps": 189,
+"terms": 210,
+"explicit": false
+}
+],
+"111": [
+"chains_from_giuga/free_111.txt",
+{
+"n": 111,
+"p0": 5,
+"steps": 13,
+"terms": 18,
+"explicit": false
+}
+],
+"113": [
+"chains_from_giuga/free_113.txt",
+{
+"n": 113,
+"p0": 3,
+"steps": 5,
+"terms": 8,
+"explicit": true,
+"elements": [
+113,
+2,
+3,
+67,
+7,
+34477,
+178945,
+178344158228021
+]
+}
+],
+"114": [
+"chains_from_giuga/free_114.txt",
+{
+"n": 114,
+"p0": 31,
+"steps": 287,
+"terms": 318,
+"explicit": false
+}
+],
+"116": [
+"chains_from_giuga/free_116.txt",
+{
+"n": 116,
+"p0": 8,
+"steps": 34,
+"terms": 42,
+"explicit": false
+}
+],
+"118": [
+"chains_from_giuga/free_118.txt",
+{
+"n": 118,
+"p0": 8,
+"steps": 40,
+"terms": 48,
+"explicit": false
+}
+],
+"119": [
+"chains_from_giuga/free_119.txt",
+{
+"n": 119,
+"p0": 3,
+"steps": 9,
+"terms": 12,
+"explicit": false
+}
+],
+"124": [
+"chains_from_giuga/free_124.txt",
+{
+"n": 124,
+"p0": 8,
+"steps": 25,
+"terms": 33,
+"explicit": false
+}
+],
+"127": [
+"chains_from_giuga/free_127.txt",
+{
+"n": 127,
+"p0": 3,
+"steps": 6,
+"terms": 9,
+"explicit": true,
+"elements": [
+127,
+2,
+3,
+23,
+41,
+11,
+66449,
+163877665,
+30190502999979361
+]
+}
+],
+"128": [
+"chains_from_giuga/free_128.txt",
+{
+"n": 128,
+"p0": 8,
+"steps": 30,
+"terms": 38,
+"explicit": false
+}
+],
+"130": [
+"chains_from_giuga/free_130.txt",
+{
+"n": 130,
+"p0": 20,
+"steps": 269,
+"terms": 289,
+"explicit": false
+}
+],
+"131": [
+"chains_from_giuga/free_131.txt",
+{
+"n": 131,
+"p0": 3,
+"steps": 8,
+"terms": 11,
+"explicit": false
+}
+],
+"132": [
+"chains_from_giuga/free_132.txt",
+{
+"n": 132,
+"p0": 38,
+"steps": 434,
+"terms": 472,
+"explicit": false
+}
+],
+"134": [
+"chains_from_giuga/free_134.txt",
+{
+"n": 134,
+"p0": 8,
+"steps": 31,
+"terms": 39,
+"explicit": false
+}
+],
+"136": [
+"chains_from_giuga/free_136.txt",
+{
+"n": 136,
+"p0": 9,
+"steps": 41,
+"terms": 50,
+"explicit": false
+}
+],
+"137": [
+"chains_from_giuga/free_137.txt",
+{
+"n": 137,
+"p0": 3,
+"steps": 6,
+"terms": 9,
+"explicit": true,
+"elements": [
+137,
+2,
+3,
+7,
+61,
+10835,
+40787,
+229119315121,
+7424182619396199086513
+]
+}
+],
+"138": [
+"chains_from_giuga/free_138.txt",
+{
+"n": 138,
+"p0": 30,
+"steps": 285,
+"terms": 315,
+"explicit": false
+}
+],
+"140": [
+"chains_from_giuga/free_140.txt",
+{
+"n": 140,
+"p0": 26,
+"steps": 278,
+"terms": 304,
+"explicit": false
+}
+],
+"149": [
+"chains_from_giuga/free_149.txt",
+{
+"n": 149,
+"p0": 3,
+"steps": 4,
+"terms": 7,
+"explicit": true,
+"elements": [
+149,
+2,
+3,
+11,
+17,
+101,
+3109
+]
+}
+],
+"151": [
+"chains_from_giuga/free_151.txt",
+{
+"n": 151,
+"p0": 3,
+"steps": 5,
+"terms": 8,
+"explicit": true,
+"elements": [
+151,
+2,
+3,
+97,
+17,
+11,
+444161,
+317361415625
+]
+}
+],
+"155": [
+"chains_from_giuga/free_155.txt",
+{
+"n": 155,
+"p0": 4,
+"steps": 5,
+"terms": 9,
+"explicit": true,
+"elements": [
+155,
+2,
+3,
+7,
+463,
+67,
+3667,
+123815179,
+3161721294095047139
+]
+}
+],
+"158": [
+"chains_from_giuga/free_158.txt",
+{
+"n": 158,
+"p0": 8,
+"steps": 21,
+"terms": 29,
+"explicit": false
+}
+],
+"159": [
+"chains_from_giuga/free_159.txt",
+{
+"n": 159,
+"p0": 5,
+"steps": 16,
+"terms": 21,
+"explicit": false
+}
+],
+"160": [
+"chains_from_giuga/free_160.txt",
+{
+"n": 160,
+"p0": 15,
+"steps": 234,
+"terms": 249,
+"explicit": false
+}
+],
+"166": [
+"chains_from_giuga/free_166.txt",
+{
+"n": 166,
+"p0": 8,
+"steps": 37,
+"terms": 45,
+"explicit": false
+}
+],
+"167": [
+"chains_from_giuga/free_167.txt",
+{
+"n": 167,
+"p0": 3,
+"steps": 7,
+"terms": 10,
+"explicit": false
+}
+],
+"168": [
+"chains_from_giuga/free_168.txt",
+{
+"n": 168,
+"p0": 48,
+"steps": 915,
+"terms": 963,
+"explicit": false
+}
+],
+"170": [
+"chains_from_giuga/free_170.txt",
+{
+"n": 170,
+"p0": 18,
+"steps": 248,
+"terms": 266,
+"explicit": false
+}
+],
+"172": [
+"chains_from_giuga/free_172.txt",
+{
+"n": 172,
+"p0": 8,
+"steps": 36,
+"terms": 44,
+"explicit": false
+}
+],
+"173": [
+"chains_from_giuga/free_173.txt",
+{
+"n": 173,
+"p0": 3,
+"steps": 8,
+"terms": 11,
+"explicit": false
+}
+],
+"174": [
+"chains_from_giuga/free_174.txt",
+{
+"n": 174,
+"p0": 29,
+"steps": 241,
+"terms": 270,
+"explicit": false
+}
+],
+"175": [
+"chains_from_giuga/free_175.txt",
+{
+"n": 175,
+"p0": 4,
+"steps": 10,
+"terms": 14,
+"explicit": false
+}
+],
+"177": [
+"chains_from_giuga/free_177.txt",
+{
+"n": 177,
+"p0": 5,
+"steps": 12,
+"terms": 17,
+"explicit": false
+}
+],
+"178": [
+"chains_from_giuga/free_178.txt",
+{
+"n": 178,
+"p0": 8,
+"steps": 31,
+"terms": 39,
+"explicit": false
+}
+],
+"179": [
+"chains_from_giuga/free_179.txt",
+{
+"n": 179,
+"p0": 3,
+"steps": 3,
+"terms": 6,
+"explicit": true,
+"elements": [
+179,
+2,
+3,
+55,
+7,
+24323
+]
+}
+],
+"181": [
+"chains_from_giuga/free_181.txt",
+{
+"n": 181,
+"p0": 3,
+"steps": 6,
+"terms": 9,
+"explicit": true,
+"elements": [
+181,
+2,
+3,
+601,
+7,
+61,
+4399,
+711542519,
+2429923172497936637
+]
+}
+],
+"183": [
+"chains_from_giuga/free_183.txt",
+{
+"n": 183,
+"p0": 5,
+"steps": 12,
+"terms": 17,
+"explicit": false
+}
+],
+"184": [
+"chains_from_giuga/free_184.txt",
+{
+"n": 184,
+"p0": 9,
+"steps": 29,
+"terms": 38,
+"explicit": false
+}
+],
+"187": [
+"chains_from_giuga/free_187.txt",
+{
+"n": 187,
+"p0": 3,
+"steps": 4,
+"terms": 7,
+"explicit": true,
+"elements": [
+187,
+2,
+3,
+7,
+283,
+67,
+334651
+]
+}
+],
+"190": [
+"chains_from_giuga/free_190.txt",
+{
+"n": 190,
+"p0": 18,
+"steps": 251,
+"terms": 269,
+"explicit": false
+}
+],
+"191": [
+"chains_from_giuga/free_191.txt",
+{
+"n": 191,
+"p0": 3,
+"steps": 7,
+"terms": 10,
+"explicit": false
+}
+],
+"192": [
+"chains_from_giuga/free_192.txt",
+{
+"n": 192,
+"p0": 26,
+"steps": 273,
+"terms": 299,
+"explicit": false
+}
+],
+"196": [
+"chains_from_giuga/free_196.txt",
+{
+"n": 196,
+"p0": 12,
+"steps": 65,
+"terms": 77,
+"explicit": false
+}
+],
+"199": [
+"chains_from_giuga/free_199.txt",
+{
+"n": 199,
+"p0": 3,
+"steps": 8,
+"terms": 11,
+"explicit": false
+}
+]
+}
