@@ -183,6 +183,54 @@ Both come from one agent and both are conjectures with 0 failures in the data.
 - What it constrains: **the size of the open region, case by case on n.** A proved n ≤ 4σ + 5 would remove only the
   deep-vertex case of Lemma Z, and that estimate was not re-verified.
 
+### 4b. Conjecture S3, the covering data, and the exhaustive check of 189+ (28 November)
+
+**Conjecture S3 (no three scattered branches; data, not proved).** In a connected graph satisfying (H), for every
+vertex x with deg(x) ≤ σ, there are no neighbours y₁, y₂, y₃ of x and vertices z₁, z₂, z₃ at distance 3 from x with
+d(yᵢ, zᵢ) = 2 and d(yⱼ, zᵢ) ≥ 3 for j ≠ i. Equivalently, every minimal cover of the distance-3 layer by the
+distance-2 sets of neighbours of x has at most 2 members. This would give a covering number at most 2, and a counting
+argument then gives **n ≤ 4σ + 1**. The counting step is short: the covering gives |L₃| ≤ Σ aᵧ, and (H) at each
+covering neighbour y gives bᵧ + aᵧ ≤ σ, so n ≤ 1 + 2σ + |T|σ with |T| ≤ 2.
+
+**What S3 would give.** Only the linear size bound n ≤ 4σ + 1. The best proved bound is still quadratic, n ≤ σ(3σ + 1).
+S3 has not been proved. Three proof attempts failed, and one of them showed that the constraints at x and at the nine
+branch vertices alone cannot prove it.
+
+**Covering data (exact, not heuristic; all covers by iterative-deepening set cover, none greedy).** On 169,605 distinct
+(H)-graphs (36,264 twin-free, 133,341 with twins; sources: all graphs with n ≤ 9, blow-up families, annealed and
+machine-learning-generated graphs), over every vertex of degree at most σ:
+- The minimum number of neighbours needed to cover the distance-3 layer is never more than 2.
+- It is 0, 1 or 2 on twin-free graphs (11,664, 24,599 and 1 graphs). The only twin-free graph that needs 2 is the 7-cycle.
+- With twins it is 0, 1 or 2 on 11,630, 116,638 and 5,073 graphs.
+- Counting all odd layers at least 3 instead of only the third layer gives identical numbers vertex by vertex
+  (780,000 vertex rows).
+- Separately, 3.48 million random weighted blow-ups of paths and cycles gave 580,683 graphs satisfying (H), none needing
+  3. A further 2.7 million annealed (H)-graphs also needed at most 2.
+- The inequality the covering gives is n ≤ 4σ + 1, not the data's n ≤ 4σ − 1 (for σ ≥ 2): the argument loses 2. The
+  data's largest n/σ at σ ≥ 2 is 3.5.
+
+These are data about the graphs we tested. The large ones are blow-ups or close to them, and the general graphs tested
+are small (n ≤ 9).
+
+**Exhaustive check of 189+ (data, not a proof).** Conjecture 189+ (above) says that a 2-connected non-traceable graph
+with n ≥ 2σ + 3 has max distEven ≥ σ + 3. We enumerated graphs with nauty's `geng` and tested every graph with
+DEF ≤ 1 for traceability by an exact subset DP:
+- n ≤ 10: all 2-connected graphs (9,743,542 at n = 10). The 19 non-traceable graphs with DEF = 1 all have n = 2σ + 2,
+  outside the range of 189+.
+- **n = 11: complete.** All 900,969,091 graphs of minimum degree at least 2. In the range n ≥ 2σ + 3 only σ ≤ 4 matters;
+  7,155 + 7,398,217 graphs with DEF ≤ 1 went through the exact DP, and none was non-traceable.
+- **n = 12: partial.** The first run covered residue classes 0 to 102 of 400 of `geng -d4 -C` (12,532,979,313 graphs,
+  about 26% of the estimated total); the continuation had finished classes 103 to 157 when this was written (so 158 of
+  400, about 40%), with no non-traceable graph with DEF ≤ 1 in any of them. The rest of minimum degree 4 is still running.
+  Minimum degree 2 and 3 at n = 12 (about 1.6 × 10¹¹ graphs) was not run.
+- No counterexample to 189+ was found anywhere. So the statement "every 2-connected graph on at most 11 vertices
+  satisfies 189+" is checked; n = 12 is not finished.
+- Cross-check: the D₂ and B families were rebuilt and tested by an independent exact DP and networkx for σ = 3 to 6
+  (42 graphs, n ≤ 22). All are non-traceable, with the claimed κ and DEF.
+
+Files: this data comes from the main working repository (`sprint/fable2-intuition/I4` for the covering data,
+`sprint/fable2-conjectures/J2` for the enumeration); the scripts are not in this folder.
+
 ### 5. Routes we now regard as dead
 
 "Dead" means: we could not find a version of the route that survives the data, and for each we give why. It does not mean
