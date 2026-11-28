@@ -83,3 +83,36 @@ witnesses.
 - Borwein–Wong (1997);
 - Butske–Jaje–Mayernik (2000);
 - a MathSciNet citation search.
+
+## Additions of 27–28 November 2026
+
+### Terms coprime to 6 (addition A)
+- **Brenton–Hill (1988),** p. 61, Question 2 asks for which classes C of integers the equation is solvable for any
+  prefix inside C ("the set of prime numbers? The set of odd integers > 1?"). Their example of a class that cannot be
+  completed is the progression {3 + 4t}. Nothing is said about integers coprime to 6. One solution inside a class is
+  not an answer to Question 2.
+- **BBBG (1996),** Problem 3 asks for odd Giuga sequences. A Giuga sequence with no term divisible by 2 or 3 was not
+  asked.
+- **Wikipedia, MathWorld, OEIS (A075441, A075461, A029876), arXiv 2018–2026 listings:** nothing on coprime-to-6
+  solutions. Verdict: new as far as checked.
+- **The two-term step** (a − M)(b − M) = M² − 1 is the Giuga-sign analogue of Brenton–Hill Prop. 12 (case m = 2) and
+  Brenton–Bruner (1994) Lemma 2 (Π² + 1 = FG). BBBG Theorem 4 is a different one-step recursion.
+
+### Which n occur in a solution (addition C)
+- Brenton–Hill list all solutions with at most 7 terms but state no theorem about which integers occur; Brenton–Bruner,
+  OEIS and MathWorld have nothing on it. Verdict: new as far as checked, weak coverage.
+
+### Length mod 8 (addition E)
+- **T. B. Hughes,** PALOMAR-2026-11-26-000006, Prop. 14: |P| ≡ v + 1 (mod 8) for the prime-factor set P of a Giuga
+  counterexample of value v, by quadratic reciprocity. **Prior art for the prime case.**
+- **N. Mavrotheris,** Zenodo, August 2026, doi:10.5281/zenodo.22085830: r ≡ a − μ (mod 8) for odd squarefree n with
+  μ/n + Σ_{p | n} 1/p = a, covering odd Giuga numbers and odd weak primary pseudoperfect numbers, by unimodular
+  lattices (van der Blij's congruence); odd PPN need ≥ 16 and odd Giuga numbers ≥ 18 prime factors. **Prior art for
+  the prime case.**
+- **BBBG (1996):** m − v ≡ 1 (mod 4) for all-odd Giuga sequences; m = 14 is open for them ("another approach is
+  needed here").
+- **Brenton–Hill (1988),** Prop. 15 case 3 and Application 16(a): an all-odd Znám solution has length ≡ 0 (mod 4) and
+  at least 12 terms.
+- Ours: the mod 8 count for arbitrary pairwise-coprime odd terms (Jacobi symbols), which covers Giuga sequences and
+  composite Znám solutions. Not found elsewhere in the sources above, Brenton–Vasiliu summaries, Janák–Skula, or
+  Butske–Jaje–Mayernik summaries; the full texts of the last two and the Chinese-language papers were not read.
