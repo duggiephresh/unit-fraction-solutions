@@ -2,3 +2,8 @@ import Erdos307.CoprimeSolution
 import Erdos307.OddZnam
 import Erdos307.OddGiuga
 import Erdos307.ValueTwoSolution
+import Erdos307.CoprimeSix.Main
+import Erdos307.GiugaFamily.Fam8
+import Erdos307.GiugaFamily.Continuation
+import Erdos307.OddLength
+import Erdos307.Reciprocity
