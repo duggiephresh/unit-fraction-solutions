@@ -101,7 +101,7 @@ Correctness does not rest on trusting any model: the explicit results are checke
 
 ## Added 27 and 28 November 2026: further results, and what each one is
 
-Five additions to the six results above. They differ in strength, so each one is labelled. None of them touches the
+Six additions to the six results above. They differ in strength, so each one is labelled. None of them touches the
 prime versions of these problems, and none has been reviewed by a human mathematician.
 
 | | Result | Status |
@@ -111,6 +111,7 @@ prime versions of these problems, and none has been reviewed by a human mathemat
 | C | Brenton–Hill "+ form" data: which n lie in a pairwise-coprime solution of Σ 1/x + 1/∏x = 1 | Data (chain certificates, independent verifier), not Lean |
 | D | Infinite-family lemmas for Znám and Giuga sequences | Lean-checked formalisation of classical results |
 | E | Length mod 8 for all-odd Giuga sequences and all-odd Znám solutions | Lean-checked; generalises a prime-case result of Hughes and of Mavrotheris (see below) |
+| F | Turán graph maximises the augmented Sombor index (Xu–Das–Bera Conjecture 4.1) | Lean-checked; Palomar PALOMAR-2026-11-28-000044; separate repository |
 
 All Lean statements below build in `lean/` together with results 1–6. `lake env lean Axioms.lean` prints the axioms of
 every main theorem: each depends only on `propext`, `Classical.choice` and `Quot.sound`. A search finds no `sorry` and
@@ -242,11 +243,46 @@ known small cases, the shortest possible all-odd Giuga sequence of value 1 has a
 all-odd Znám solution at least 16; our examples have 26 and 24 (both fit the congruences, as do the 370 and 368 terms
 of addition A).
 
+**Credit and what we checked.** Hughes and Mavrotheris proved this congruence for the **prime** factors of one
+number. We read both primary sources (Hughes's `giuga_card_mod_eight` in his `Challenge.lean` is stated for
+`n.primeFactors.card`, and Mavrotheris states it for the prime divisors). **Neither states it for non-prime terms.**
+Our extension to pairwise-coprime odd terms is a short Jacobi-for-Legendre change in the same argument.
+
 **Check it.** Lean, `lean/Erdos307/OddLength.lean`, namespace `Erdos307.OddLength`:
 - `odd_giuga_value_card_mod_eight`: all terms odd and Σ N/x = vN + 1 with N = ∏ x imply |S| ≡ v + 1 (mod 8).
 - `isGiuga_one_odd_card_mod_eight`: the same for the library's `IsGiuga S 1`, giving |S| ≡ 2 (mod 8).
 - `odd_znam_card_mod_eight`, `odd_znam_rat_card_mod_eight`: all terms odd and Σ 1/x + 1/∏x = 1 imply |S| ≡ 0 (mod 8).
 - `odd_giuga_card_ne_14_22`, `odd_znam_card_ne_12_20`: the corollaries.
+
+### F. The Turán graph and the augmented Sombor index (separate repository)
+
+**Statement.** For a k-partite graph G of order n ≥ 3 with no K₂ component, the augmented Sombor index ASO(G) is at
+most ASO of the Turán graph T(n, k), with equality only for the Turán graph (Xu–Das–Bera, Conjecture 4.1; the connected
+case is also stated). Lean-checked, standard axioms only, no `sorry`, no `native_decide`. The proof uses a Lean-checked
+interval branch-and-bound (1,503 boxes, about 90 seconds in the kernel).
+
+- Repository: [aso-turan-lean](https://github.com/duggiephresh/aso-turan-lean), pinned at commit
+  `3d9b73d7f516da83a4017b3619ea27e18b4c0398`.
+- Palomar: [PALOMAR-2026-11-28-000044](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000044).
+- [View in Lean](https://live.lean-lang.org/#url=https%3A%2F%2Fraw.githubusercontent.com%2Fduggiephresh%2Faso-turan-lean%2F3d9b73d7f516da83a4017b3619ea27e18b4c0398%2FChallenge.lean)
+  (the statement, as stated in `Challenge.lean`; the proof is in `Solution.lean` in the same repository).
+
+Status: proved by AI agents and checked by the Lean kernel; not human-reviewed. This is not an Egyptian-fraction
+result. It is listed here because it comes from the same setup.
+
+### G. Odd-length congruence, as a standalone package (item E)
+
+The length-mod-8 theorem of item E, packaged for the Palomar registry with a self-contained proof (Jacobi symbols,
+reciprocity, mod 8).
+
+- Repository: [palomar-odd-length](https://github.com/duggiephresh/palomar-odd-length), pinned at commit
+  `a7a4bec0924c120a54da1fe7c419ebaa39e09caf`.
+- [View in Lean](https://live.lean-lang.org/#url=https%3A%2F%2Fraw.githubusercontent.com%2Fduggiephresh%2Fpalomar-odd-length%2Fa7a4bec0924c120a54da1fe7c419ebaa39e09caf%2FChallenge.lean)
+  (the statement; the proof is in `Solution.lean`).
+- Palomar: (Palomar: pending).
+- Credit: for the **prime** case this is the theorem of T. B. Hughes (Palomar PALOMAR-2026-11-26-000006, Proposition 14)
+  and N. Mavrotheris (Zenodo, doi:10.5281/zenodo.22085830). Neither states it for non-prime terms, which we checked in
+  their primary sources. Only the extension to pairwise-coprime odd terms, which may be composite, is ours.
 
 ### Sources not reached in the novelty checks
 
